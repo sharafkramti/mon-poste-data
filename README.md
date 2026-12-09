@@ -55,28 +55,28 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ## Captures
 
 ### Terminal CMD
-![CMD](captures/01_cmd.png)
+![CMD](captures01_cmd.png)
 
 ### Git Bash
-![Git Bash](captures/02_gitbash.png)
+![Git Bash](capture-02_gitbash.png)
 
 ### Dépôt GitHub
-![GitHub](captures/03_github.png)
+![GitHub](capture 03_GitHub.png)
 
 ### Python : hello.py
-![hello.py](captures/04_python_hello.png)
+![hello.py](capture04_python_hello.png)
 
 ### Python : ventes.py
-![ventes.py](captures/05_python_ventes.png)
+![ventes.py](capture 05_python_ventes.png)
 
 ### Notebook
-![Notebook](captures/06_notebook.png)
+![Notebook](caputure 06_notebook.png)
 
 ### MySQL Workbench
-![MySQL](captures/07_mysql.png)
+![MySQL](capture_07_mysql.png)
 
 ### Power BI
-![Power BI](captures/08_powerbi.png)
+![Power BI](captures_08_powerbi.png)
 
 ## Ce que j'ai appris / mes difficultés
 

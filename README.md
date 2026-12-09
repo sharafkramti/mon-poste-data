@@ -61,22 +61,22 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ![Git Bash](captures/capture-02_gitbash.png)
 
 ### Dépôt GitHub
-![GitHub](captures/capture 03_GitHub.png)
+![GitHub](captures/capture_03_GitHub.png)
 
 ### Python : hello.py
-![hello.py](capture04_python_hello.png)
+![hello.py](captures/capture04_python_hello.png)
 
 ### Python : ventes.py
-![ventes.py](capture 05_python_ventes.png)
+![ventes.py](captures/capture_05_python_ventes.png)
 
 ### Notebook
-![Notebook](caputure 06_notebook.png)
+![Notebook](captures/caputure_06_notebook.png)
 
 ### MySQL Workbench
-![MySQL](capture_07_mysql.png)
+![MySQL](captures/capture_07_mysql.png)
 
 ### Power BI
-![Power BI](captures_08_powerbi.png)
+![Power BI](captures/capture_08_powerbi.png)
 
 ## Ce que j'ai appris / mes difficultés
 

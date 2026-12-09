@@ -55,13 +55,13 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ## Captures
 
 ### Terminal CMD
-![CMD](captures01_cmd.png)
+![CMD](captures/captures01_cmd.png)
 
 ### Git Bash
-![Git Bash](capture-02_gitbash.png)
+![Git Bash](captures/capture-02_gitbash.png)
 
 ### Dépôt GitHub
-![GitHub](capture 03_GitHub.png)
+![GitHub](captures/capture 03_GitHub.png)
 
 ### Python : hello.py
 ![hello.py](capture04_python_hello.png)
